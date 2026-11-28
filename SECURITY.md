@@ -9,7 +9,7 @@ We take the security of CodeSafe seriously. Thank you for helping keep CodeSafe 
 Instead, please report them privately using one of the following channels:
 
 1. **GitHub private vulnerability reporting (preferred):** open the [Security tab](https://github.com/Infinitode/CodeSafe/security) of this repository and choose **Report a vulnerability** (or go directly to https://github.com/Infinitode/CodeSafe/security/advisories/new). This creates a private advisory visible only to the maintainers, and allows us to collaborate on the fix and publish a coordinated disclosure.
-2. **Email:** [infinitode.ltd@gmail.com](mailto:infinitode.ltd@gmail.com) with a subject line starting with `[SECURITY] CodeSafe`.
+2. **Email:** [infinitode.ltd@gmail.com](mailto:infinitode.ltd@gmail.com) with a subject line starting with `[SECURITY] CodeSafe`. If GitHub private vulnerability reporting is ever unavailable (the button missing on the Security tab), use this email instead - it reaches the maintainers directly. Please also check your spam folder for our reply: our first response has been filed as spam before.
 
 Please include as much of the following as you can:
 
