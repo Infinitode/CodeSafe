@@ -13,7 +13,7 @@ so the reporters can be told exactly when their credit becomes visible there.
 - **Juan Lucas Armendares** of **Sunplace Solutions** - reported the
   result-deserialization RCE (GHSA-2565-87hp-2588).
 - **[@stilwel](https://github.com/stilwel)** - reported the `str.format`
-  replacement-field traversal.
+  replacement-field traversal (GHSA-h6v8-q8xm-2cvq).
 
 Both were added to the README after the 0.0.7 upload. They are already visible
 on GitHub in the [Security Advisory](README.md#security-advisory) section and
@@ -23,8 +23,9 @@ the v0.0.7 changelog.
 
 - The `str.format` replacement-field traversal section (affected 0.0.3 - 0.0.6,
   fixed 0.0.7) and its advisory link.
-- The GHSA ID `GHSA-2565-87hp-2588` replacing the "GHSA to be assigned"
-  placeholder in the advisory table.
+- The GHSA IDs `GHSA-2565-87hp-2588` and `GHSA-h6v8-q8xm-2cvq` replacing the
+  "GHSA to be assigned" / "advisory pending" placeholders in the advisory
+  table.
 - The `SECURITY.md` note documenting the email reporting fallback, and the
   request to check spam for replies.
 
